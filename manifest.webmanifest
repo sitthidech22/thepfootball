@@ -1,0 +1,10 @@
+{
+  "name": "เทพฟุตบอล",
+  "short_name": "เทพฟุตบอล",
+  "description": "แอปวิเคราะห์ฟุตบอลและบันทึกผลย้อนหลัง",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#081629",
+  "lang": "th"
+}
